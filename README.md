@@ -101,3 +101,9 @@ disabled until their complete legacy configuration is present.
 Follow [docs/vercel-deployment.md](./docs/vercel-deployment.md) for the complete
 project setup, zero-configuration behavior, verification steps, and rollback
 procedure.
+
+
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+Released under MIT.
+If this helps you, drop a ⭐.
