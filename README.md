@@ -107,3 +107,11 @@ procedure.
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 Released under MIT.
 If this helps you, drop a ⭐.
+
+
+## 💾 Data Warning
+Make backup before upgrading versions.
+Corruption risk exists on custom operations.
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
