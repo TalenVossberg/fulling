@@ -115,3 +115,27 @@ Corruption risk exists on custom operations.
 ## 📄 License
 ![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
 [Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
+
+
+## Breaking Changes
+
+### Migration from v1.x to v2.0
+
+v2.0 is a major release with several breaking changes.
+**Please read this section carefully before upgrading.**
+
+#### 1. Package rename
+```java
+// Before (v1)
+import com.example.old.fulling;
+// After (v2)
+import com.example.fulling;
+```
+
+#### 2. Database migration
+Run the migration script: `flyway migrate`
+
+#### 3. API response shape
+`{ data: {...} }` → `{ items: [...] }` (paginated)
+
+See [MIGRATION-v2.md](MIGRATION-v2.md) for full details.
