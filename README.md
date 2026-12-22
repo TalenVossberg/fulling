@@ -139,3 +139,22 @@ Run the migration script: `flyway migrate`
 `{ data: {...} }` → `{ items: [...] }` (paginated)
 
 See [MIGRATION-v2.md](MIGRATION-v2.md) for full details.
+
+
+## Configuration
+
+fulling uses environment variables or a `.env` file for configuration.
+
+### Required
+| Variable | Description | Default |
+|----------|-------------|---------|
+| `DATABASE_URL` | JDBC connection string | `jdbc:sqlite:fulling.db` |
+| `LOG_LEVEL` | Logging level | `INFO` |
+
+### Optional
+| Variable | Description |
+|----------|-------------|
+| `CACHE_TTL` | Cache lifetime in seconds |
+| `FEATURE_NEW_UI` | Enable experimental UI |
+
+Copy `.env.example` to `.env` and edit accordingly.
